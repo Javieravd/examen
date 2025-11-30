@@ -1,2 +1,2 @@
 # examen
-venta de productos de belleza
+venta de productos futuristas
